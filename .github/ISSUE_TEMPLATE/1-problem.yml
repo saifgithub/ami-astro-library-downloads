@@ -1,0 +1,57 @@
+name: Report a problem
+description: Something went wrong, looks wrong, or is confusing.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing. Short answers are fine.
+
+        **Everything here is public, including pictures.** Please hide names, folder paths, computer addresses and passwords. Image files can contain the place where they were taken, so a screenshot is safer.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you see, and what did you expect? If there was a message, please copy it word for word.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What were you doing just before?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: The number in the name of the file you downloaded.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where in the app?
+      options:
+        - Installing or opening the app
+        - Choosing Storage and Active
+        - Sorting or fetching files
+        - Matching calibration
+        - Fix (names, filters, calibration, Delete)
+        - Bring
+        - Finish
+        - Looking at frames
+        - Somewhere else, or not sure
+    validations:
+      required: true
+  - type: input
+    id: gear
+    attributes:
+      label: Camera and capture program
+      placeholder: ZWO ASI2600MC, NINA
+  - type: input
+    id: mac
+    attributes:
+      label: Your Mac and macOS version
+      placeholder: M2, macOS 15.1
