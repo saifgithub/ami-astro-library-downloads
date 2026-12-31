@@ -26,7 +26,7 @@ body:
     attributes:
       label: App version
       description: The number in the name of the file you downloaded.
-      placeholder: "0.1.0"
+      placeholder: "0.2.0"
     validations:
       required: true
   - type: dropdown
@@ -53,5 +53,5 @@ body:
   - type: input
     id: mac
     attributes:
-      label: Your Mac and macOS version
-      placeholder: M2, macOS 15.1
+      label: Your computer and its system
+      placeholder: M2, macOS 15.1 (or Windows 11)
